@@ -1,0 +1,27 @@
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+h1{
+    background:blue;
+    color:white;
+    padding:20px;
+}
+
+div{
+    background:white;
+    margin:20px;
+    padding:20px;
+}
+img{
+    border-radius:50%;
+    margin-top:20px;
+}
+
+a{
+    text-decoration:none;
+    color:blue;
+    font-weight:bold;
+}

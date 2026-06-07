@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>Vaishnavi Portfolio</h1>
+
+<h2>About Me</h2>
+
+<p>
+Python Developer and AI Enthusiast.
+</p>
+
+<h2>Skills</h2>
+
+<ul>
+    <li>Python</li>
+    <li>Java</li>
+    <li>SQL</li>
+</ul>
+
+<h2>Projects</h2>
+
+{% for project in projects %}
+
+<div>
+    <h3>{{ project[1] }}</h3>
+    <p>{{ project[2] }}</p>
+</div>
+
+{% endfor %}
+<h2>Contact</h2>
+
+<p>Email: challavaishnavi04@gmail.com.com</p>
+<p>LinkedIn: https://www.linkedin.com/in/vaishnavi-challa-a663143a0?utm_source=share_via&utm_content=profile&utm_medium=member_android</p>
+<p>GitHub:https://github.com/challavaishnavi04-max</p>
+<a href ="/resume.pdf"download>Download Resume</a>
+</body>
+</html>
